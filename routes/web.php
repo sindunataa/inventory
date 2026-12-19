@@ -7,5 +7,8 @@ Route::get('/', function () {
 });
 
 Route::get('/hello', function() {
-    return view('hello', ['nama' => 'Sindunata']);
+    return view('hello', [
+        'nama' => 'Sindunata', 
+        'goal' => 'membuat aplikasi inventory go live'
+    ]);
 });
