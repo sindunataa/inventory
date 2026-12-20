@@ -15,3 +15,4 @@ Route::get('/hello', function() {
 
 Route::get('/inventory', [InventoryController::class, 'index'])->name('inventory.index'); 
 Route::get('/inventory/{sku}', [InventoryController::class, 'show'])->name('inventory.show'); 
+
